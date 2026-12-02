@@ -29,6 +29,13 @@ git log --oneline        # what was built
 cat PLAN.md              # what is left
 ```
 
+## Build and test the C# code
+
+```
+cd /workspace
+dotnet test              # uses K2Generator.sln at the repository root
+```
+
 ## Run the model evaluation
 
 ```

@@ -7,7 +7,8 @@ Milestone M2 Foundations, Linux part. Tasks that need a K2 server are listed at 
 ## Validation layer (C#, .NET 10)
 
 - [x] T1 Create the solution: `compiler/K2Generator.sln`, class library `compiler/K2Generator.Spec` (net10.0), test project `tests/K2Generator.Spec.Tests` (xUnit). `dotnet build` and `dotnet test` run green with one placeholder test.
-- [ ] T1a Make plain `dotnet test` work from the repository root (it has no project file there; today it must be run as `dotnet test compiler/K2Generator.sln`), or state the command in README.md.
+- [x] T1a Make plain `dotnet test` work from the repository root (it has no project file there; today it must be run as `dotnet test compiler/K2Generator.sln`), or state the command in README.md.
+- [ ] T1b Update `Microsoft.NET.Test.Sdk` in the test project: `dotnet test` warns that VSTEST_ARTIFACTS_DIRECTORY is not found because the package is outdated.
 - [ ] T2 Model classes for the specification (application, entity, field, association, view, form) and a loader that reads a JSON file with System.Text.Json. Test: every `scenarios/*/reference.json` loads.
 - [ ] T3 Schema check against `schema/appspec.schema.json` (rule 1 of `spec/SPEC.md`). Use a maintained JSON Schema library for .NET, named in the commit message. Tests: one valid scenario, one file per type of schema error.
 - [ ] T4 Consistency checks, rules 2 to 5. Tests mirror `consistency_errors` in `model/k2spec.py`.

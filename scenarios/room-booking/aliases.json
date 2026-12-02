@@ -1,0 +1,30 @@
+{
+  "Room": [
+    "MeetingRoom"
+  ],
+  "Booking": [
+    "RoomBooking",
+    "Reservation"
+  ],
+  "Room.Name": [
+    "RoomName"
+  ],
+  "Room.HasVideoConference": [
+    "VideoConference",
+    "HasVideoConferencing",
+    "VideoConferencing"
+  ],
+  "Booking.StartTime": [
+    "StartDateTime",
+    "Start"
+  ],
+  "Booking.EndTime": [
+    "EndDateTime",
+    "End"
+  ],
+  "Booking.BookedBy": [
+    "BookedByName",
+    "Organizer",
+    "Organiser"
+  ]
+}

@@ -1,0 +1,1 @@
+Demandes de déplacement. Une demande a le nom du voyageur, la destination, la date de départ, la date de retour, l'objet du déplacement en texte libre, un coût estimé, l'indication du besoin d'un hôtel et un statut.

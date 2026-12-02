@@ -1,0 +1,1 @@
+Feuilles de temps hebdomadaires. Une feuille de temps a le nom de l'employé, la date de début de semaine et un statut. Elle contient des saisies. Chaque saisie a la date travaillée, un code projet, les heures travaillées (décimales possibles, par exemple 7,5) et un commentaire facultatif.

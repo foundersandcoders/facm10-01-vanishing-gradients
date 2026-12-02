@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "0.1",
+  "application": {
+    "name": "Contract Register"
+  },
+  "entities": [
+    {
+      "name": "Contract",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "Reference",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "CounterpartyName",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "StartDate",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "EndDate",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "AnnualValue",
+          "type": "decimal",
+          "required": true
+        },
+        {
+          "name": "IsAutoRenewal",
+          "type": "yesNo",
+          "required": true
+        },
+        {
+          "name": "Notes",
+          "type": "longText",
+          "required": false
+        }
+      ]
+    }
+  ],
+  "associations": []
+}

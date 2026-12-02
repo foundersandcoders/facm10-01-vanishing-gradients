@@ -1,0 +1,1 @@
+Employees submit expense claims. A claim stores the employee's name, the submission date, the total amount and a status. A claim is made of expense lines. Each line has the date of the expense, a category, an amount, whether a receipt is attached (yes or no) and an optional comment.

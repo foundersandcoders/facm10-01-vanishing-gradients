@@ -1,0 +1,1 @@
+We need an application to manage leave requests. Each request records the employee's name, the start date, the end date, the type of leave and a status. The employee can add a reason as a free comment, which is optional.

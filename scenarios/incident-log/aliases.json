@@ -1,0 +1,18 @@
+{
+  "Incident.ReportedAt": [
+    "ReportedDateTime",
+    "ReportedOn",
+    "ReportDateTime",
+    "ReportedDate"
+  ],
+  "Incident.IsResolved": [
+    "Resolved"
+  ],
+  "Incident.Severity": [
+    "SeverityLevel"
+  ],
+  "Incident.ReportedBy": [
+    "ReporterName",
+    "Reporter"
+  ]
+}

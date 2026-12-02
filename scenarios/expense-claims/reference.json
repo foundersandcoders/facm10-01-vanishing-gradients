@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "0.1",
+  "application": {
+    "name": "Expense Claims"
+  },
+  "entities": [
+    {
+      "name": "ExpenseClaim",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "EmployeeName",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "SubmissionDate",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "TotalAmount",
+          "type": "decimal",
+          "required": true
+        },
+        {
+          "name": "Status",
+          "type": "text",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "ExpenseLine",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "ExpenseClaimId",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "ExpenseDate",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "Category",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Amount",
+          "type": "decimal",
+          "required": true
+        },
+        {
+          "name": "HasReceipt",
+          "type": "yesNo",
+          "required": true
+        },
+        {
+          "name": "Comment",
+          "type": "longText",
+          "required": false
+        }
+      ]
+    }
+  ],
+  "associations": [
+    {
+      "parent": "ExpenseClaim",
+      "child": "ExpenseLine",
+      "cardinality": "oneToMany"
+    }
+  ]
+}

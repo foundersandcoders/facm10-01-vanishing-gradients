@@ -1,0 +1,1 @@
+Demandes de changement informatique. Une demande de changement a un titre, une description, le demandeur, la date de la demande, un niveau d'impact, une date et heure de début prévues, une date et heure de fin prévues, l'indication d'une interruption de service nécessaire et un statut.

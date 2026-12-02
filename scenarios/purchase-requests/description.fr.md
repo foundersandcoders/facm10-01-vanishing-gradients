@@ -1,0 +1,1 @@
+Les collaborateurs créent des demandes d'achat. Une demande comporte le nom du demandeur, le service, la date de la demande, une justification rédigée et un statut. Chaque demande contient plusieurs lignes, et chaque ligne indique le nom de l'article, une quantité et un prix unitaire.

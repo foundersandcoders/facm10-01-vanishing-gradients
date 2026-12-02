@@ -1,0 +1,1 @@
+Employees ask for training through this application. A training request has the employee's name, the course title, the training provider, the start date, the cost, the duration in days as a whole number, a justification text and a status.

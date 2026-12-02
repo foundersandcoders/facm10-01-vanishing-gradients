@@ -1,0 +1,1 @@
+Build an asset register. Every asset has an asset tag, a name, a category, a purchase date, a purchase price and a location. It can be assigned to a person, which is optional, and we need a flag saying whether the asset is still active.

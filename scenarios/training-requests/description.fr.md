@@ -1,0 +1,1 @@
+Les employés demandent des formations via cette application. Une demande de formation comporte le nom de l'employé, l'intitulé de la formation, l'organisme de formation, la date de début, le coût, la durée en jours en nombre entier, un texte de justification et un statut.

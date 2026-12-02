@@ -1,0 +1,1 @@
+An application to book meeting rooms. A room has a name, a capacity (number of seats), a floor and whether it has video conferencing. People make bookings for a room. A booking has who booked it, a start date and time, an end date and time and a subject.

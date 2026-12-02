@@ -1,0 +1,1 @@
+Créez un registre des équipements. Chaque équipement possède une étiquette d'inventaire, un nom, une catégorie, une date d'achat, un prix d'achat et un emplacement. Il peut être attribué à une personne, ce qui est facultatif, et il faut un indicateur précisant si l'équipement est toujours actif.

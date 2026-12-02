@@ -1,0 +1,24 @@
+{
+  "Visit": [
+    "VisitorLog",
+    "Visitor",
+    "VisitorVisit"
+  ],
+  "Visit.ArrivalTime": [
+    "ArrivalDateTime",
+    "Arrival",
+    "ArrivedAt"
+  ],
+  "Visit.DepartureTime": [
+    "DepartureDateTime",
+    "Departure",
+    "DepartedAt"
+  ],
+  "Visit.HostName": [
+    "Host"
+  ],
+  "Visit.Company": [
+    "VisitorCompany",
+    "CompanyName"
+  ]
+}

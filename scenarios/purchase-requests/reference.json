@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "0.1",
+  "application": {
+    "name": "Purchase Requests"
+  },
+  "entities": [
+    {
+      "name": "PurchaseRequest",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "RequesterName",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Department",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "RequestDate",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "Justification",
+          "type": "longText",
+          "required": true
+        },
+        {
+          "name": "Status",
+          "type": "text",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "PurchaseRequestLine",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "PurchaseRequestId",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "ItemName",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Quantity",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "UnitPrice",
+          "type": "decimal",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "associations": [
+    {
+      "parent": "PurchaseRequest",
+      "child": "PurchaseRequestLine",
+      "cardinality": "oneToMany"
+    }
+  ]
+}

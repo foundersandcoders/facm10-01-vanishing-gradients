@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "0.1",
+  "application": {
+    "name": "IT Access Requests"
+  },
+  "entities": [
+    {
+      "name": "AccessRequest",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "EmployeeName",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "SystemName",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "AccessLevel",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "NeededFrom",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "BusinessReason",
+          "type": "longText",
+          "required": true
+        },
+        {
+          "name": "ManagerName",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "IsTemporary",
+          "type": "yesNo",
+          "required": true
+        },
+        {
+          "name": "ExpiryDate",
+          "type": "date",
+          "required": false
+        },
+        {
+          "name": "Status",
+          "type": "text",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "associations": []
+}

@@ -1,0 +1,26 @@
+{
+  "TimesheetEntry": [
+    "Entry",
+    "TimeEntry",
+    "TimesheetLine"
+  ],
+  "Timesheet.EmployeeName": [
+    "Employee"
+  ],
+  "Timesheet.WeekStartDate": [
+    "WeekStart"
+  ],
+  "TimesheetEntry.WorkDate": [
+    "Date",
+    "EntryDate"
+  ],
+  "TimesheetEntry.Hours": [
+    "HoursWorked"
+  ],
+  "TimesheetEntry.ProjectCode": [
+    "Project"
+  ],
+  "TimesheetEntry.Comment": [
+    "Comments"
+  ]
+}

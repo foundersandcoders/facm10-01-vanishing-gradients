@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "0.1",
+  "application": {
+    "name": "Document Approval"
+  },
+  "entities": [
+    {
+      "name": "DocumentApproval",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "DocumentTitle",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Version",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Author",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "SubmittedDate",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "ApproverName",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Decision",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "DecisionDate",
+          "type": "date",
+          "required": false
+        },
+        {
+          "name": "Comments",
+          "type": "longText",
+          "required": false
+        }
+      ]
+    }
+  ],
+  "associations": []
+}

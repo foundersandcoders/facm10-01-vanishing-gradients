@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "0.1",
+  "application": {
+    "name": "Equipment Loans"
+  },
+  "entities": [
+    {
+      "name": "Equipment",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "SerialNumber",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Category",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "IsAvailable",
+          "type": "yesNo",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "Loan",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "EquipmentId",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "BorrowerName",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "LoanDate",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "ExpectedReturnDate",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "ActualReturnDate",
+          "type": "date",
+          "required": false
+        },
+        {
+          "name": "ConditionNotes",
+          "type": "longText",
+          "required": false
+        }
+      ]
+    }
+  ],
+  "associations": [
+    {
+      "parent": "Equipment",
+      "child": "Loan",
+      "cardinality": "oneToMany"
+    }
+  ]
+}

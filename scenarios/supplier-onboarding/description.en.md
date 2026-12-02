@@ -1,0 +1,1 @@
+We onboard new suppliers. A supplier has a company name, a registration number, a postal address as free text, a country and an approved flag. A supplier has several contacts. Each contact has a full name, an email, a phone number (optional) and a role.

@@ -1,0 +1,6 @@
+bin/
+obj/
+factory/logs/
+model/results/*.jsonl
+__pycache__/
+.env

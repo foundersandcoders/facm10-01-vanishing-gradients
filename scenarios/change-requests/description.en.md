@@ -1,0 +1,1 @@
+IT change requests. A change request has a title, a description, who requested it, the date requested, an impact level, a planned start date and time, a planned end date and time, whether downtime is required and a status.

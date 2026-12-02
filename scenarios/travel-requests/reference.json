@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "0.1",
+  "application": {
+    "name": "Travel Requests"
+  },
+  "entities": [
+    {
+      "name": "TravelRequest",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "TravellerName",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Destination",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "DepartureDate",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "ReturnDate",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "Purpose",
+          "type": "longText",
+          "required": true
+        },
+        {
+          "name": "EstimatedCost",
+          "type": "decimal",
+          "required": true
+        },
+        {
+          "name": "IsHotelNeeded",
+          "type": "yesNo",
+          "required": true
+        },
+        {
+          "name": "Status",
+          "type": "text",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "associations": []
+}

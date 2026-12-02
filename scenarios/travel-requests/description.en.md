@@ -1,0 +1,1 @@
+Travel requests. A request has the traveller's name, the destination, the departure date, the return date, the purpose of the trip as free text, an estimated cost, whether a hotel is needed and a status.

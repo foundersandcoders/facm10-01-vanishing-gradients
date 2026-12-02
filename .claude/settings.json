@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(/home/dev/k2-holdout/**)",
+      "Bash(cat /home/dev/k2-holdout:*)",
+      "Bash(curl:*)",
+      "Bash(wget:*)"
+    ]
+  }
+}

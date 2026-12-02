@@ -1,0 +1,18 @@
+{
+  "Loan": [
+    "EquipmentLoan"
+  ],
+  "Equipment.Name": [
+    "EquipmentName"
+  ],
+  "Equipment.IsAvailable": [
+    "Available"
+  ],
+  "Loan.BorrowerName": [
+    "Borrower"
+  ],
+  "Loan.ConditionNotes": [
+    "Notes",
+    "Condition"
+  ]
+}

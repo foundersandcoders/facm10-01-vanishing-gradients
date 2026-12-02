@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "0.1",
+  "application": {
+    "name": "Asset Register"
+  },
+  "entities": [
+    {
+      "name": "Asset",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "AssetTag",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Category",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "PurchaseDate",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "PurchasePrice",
+          "type": "decimal",
+          "required": true
+        },
+        {
+          "name": "Location",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "AssignedTo",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "IsActive",
+          "type": "yesNo",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "associations": []
+}

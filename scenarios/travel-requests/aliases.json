@@ -1,0 +1,18 @@
+{
+  "TravelRequest.TravellerName": [
+    "TravelerName",
+    "Traveller",
+    "Traveler"
+  ],
+  "TravelRequest.IsHotelNeeded": [
+    "NeedsHotel",
+    "HotelNeeded",
+    "HotelRequired",
+    "RequiresHotel",
+    "IsHotelRequired",
+    "HasHotel"
+  ],
+  "TravelRequest.Purpose": [
+    "TripPurpose"
+  ]
+}

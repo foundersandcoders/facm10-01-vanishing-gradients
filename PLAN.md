@@ -1,0 +1,25 @@
+# PLAN
+
+One task per builder run. The builder takes the first unchecked task, completes it, ticks it and commits. A task that cannot be finished is split into smaller tasks here.
+
+Milestone M2 Foundations, Linux part. Tasks that need a K2 server are listed at the end and are not run here.
+
+## Validation layer (C#, .NET 10)
+
+- [ ] T1 Create the solution: `compiler/K2Generator.sln`, class library `compiler/K2Generator.Spec` (net10.0), test project `tests/K2Generator.Spec.Tests` (xUnit). `dotnet build` and `dotnet test` run green with one placeholder test.
+- [ ] T2 Model classes for the specification (application, entity, field, association, view, form) and a loader that reads a JSON file with System.Text.Json. Test: every `scenarios/*/reference.json` loads.
+- [ ] T3 Schema check against `schema/appspec.schema.json` (rule 1 of `spec/SPEC.md`). Use a maintained JSON Schema library for .NET, named in the commit message. Tests: one valid scenario, one file per type of schema error.
+- [ ] T4 Consistency checks, rules 2 to 5. Tests mirror `consistency_errors` in `model/k2spec.py`.
+- [ ] T5 View and form checks, rules 6 and 7. Tests with a valid views and forms example from `spec/BRD.md` and broken variants.
+- [ ] T6 Command line tool `k2gen validate <file>`: prints one error per line with its JSON path, exit code 0 or 1. Test: runs over all visible scenarios with exit code 0.
+- [ ] T7 Cross-check: a script in `tests/` runs the C# validator and `model/k2spec.py` on the same 20 scenarios and on 20 broken variants, and fails on any disagreement.
+
+## Model line (Python)
+
+- [ ] M1 Write `model/baseline.md` with the 11/11/2026 result (qwen2.5:3b, 30% correct, field F1 0.85) and the run commands for the shortlisted models.
+
+## Needs a Windows build K2 server (not run on this machine)
+
+- [ ] K1 Spike: create one SmartObject through SourceCode.SmartObjects.Authoring from a .NET Framework 4.8 console app.
+- [ ] K2 Spike: load the SourceCode assemblies from a .NET 10 process.
+- [ ] K3 Spike: export one category as .kspx with New-Package.

@@ -1,0 +1,1 @@
+Weekly timesheets. A timesheet has the employee's name, the week start date and a status. It contains entries. Each entry has the work date, a project code, the hours worked (can be decimals such as 7.5) and an optional comment.

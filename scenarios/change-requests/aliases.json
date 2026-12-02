@@ -1,0 +1,28 @@
+{
+  "ChangeRequest.RequestedDate": [
+    "RequestDate",
+    "DateRequested"
+  ],
+  "ChangeRequest.Impact": [
+    "ImpactLevel"
+  ],
+  "ChangeRequest.PlannedStart": [
+    "PlannedStartTime",
+    "PlannedStartDateTime",
+    "PlannedStartDate"
+  ],
+  "ChangeRequest.PlannedEnd": [
+    "PlannedEndTime",
+    "PlannedEndDateTime",
+    "PlannedEndDate"
+  ],
+  "ChangeRequest.IsDowntimeRequired": [
+    "RequiresDowntime",
+    "DowntimeRequired",
+    "HasDowntime"
+  ],
+  "ChangeRequest.RequestedBy": [
+    "Requester",
+    "RequesterName"
+  ]
+}

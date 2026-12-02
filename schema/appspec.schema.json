@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://amoconsultancy.com/k2-generator/appspec/0.1",
+  "title": "K2 Generator application specification",
+  "description": "Version 0.1, from the BRD section 'Application specification schema'. Entities and associations are required. Views and forms are optional in 0.1 because the visible scenarios carry the data model only. Version 2 adds rules, roles and workflow.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "application", "entities", "associations"],
+  "$defs": {
+    "pascalName": { "type": "string", "pattern": "^[A-Z][A-Za-z0-9]{0,39}$" },
+    "displayName": { "type": "string", "minLength": 1, "maxLength": 60 }
+  },
+  "properties": {
+    "schemaVersion": { "type": "string", "enum": ["0.1"] },
+    "application": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name"],
+      "properties": {
+        "name": { "$ref": "#/$defs/displayName" },
+        "category": { "type": "string", "pattern": "^Generated(/[A-Za-z0-9]+)+$" },
+        "k2Version": { "type": "string", "pattern": "^5\\.[0-9]+(\\.[0-9]+)?$" }
+      }
+    },
+    "entities": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "key", "fields"],
+        "properties": {
+          "name": { "$ref": "#/$defs/pascalName" },
+          "key": { "type": "string", "enum": ["Id"] },
+          "fields": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 25,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["name", "type", "required"],
+              "properties": {
+                "name": { "$ref": "#/$defs/pascalName" },
+                "type": { "type": "string", "enum": ["autoKey", "text", "longText", "number", "decimal", "date", "dateTime", "yesNo"] },
+                "required": { "type": "boolean" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "associations": {
+      "type": "array",
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["parent", "child", "cardinality"],
+        "properties": {
+          "parent": { "$ref": "#/$defs/pascalName" },
+          "child": { "$ref": "#/$defs/pascalName" },
+          "cardinality": { "type": "string", "enum": ["oneToMany", "oneToOne"] }
+        }
+      }
+    },
+    "views": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "type", "entity", "fields"],
+        "properties": {
+          "name": { "$ref": "#/$defs/displayName" },
+          "type": { "type": "string", "enum": ["list", "item"] },
+          "entity": { "$ref": "#/$defs/pascalName" },
+          "fields": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/pascalName" } },
+          "sortBy": { "$ref": "#/$defs/pascalName" }
+        }
+      }
+    },
+    "forms": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "views"],
+        "properties": {
+          "name": { "$ref": "#/$defs/displayName" },
+          "views": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/displayName" } },
+          "behaviours": {
+            "type": "array",
+            "items": { "type": "string", "enum": ["loadListOnOpen", "loadItemOnListClick", "refreshListOnSave"] }
+          }
+        }
+      }
+    }
+  }
+}

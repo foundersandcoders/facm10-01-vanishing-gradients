@@ -1,0 +1,1 @@
+Suivez les réclamations clients. Une réclamation comporte le nom du client, la date de réception, le canal par lequel elle est arrivée, le détail en texte long, une priorité, la personne à qui elle est attribuée (facultatif), la date d'échéance de la réponse et l'indication clôturée ou non.

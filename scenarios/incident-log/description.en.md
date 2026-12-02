@@ -1,0 +1,1 @@
+We want to log IT incidents. For each incident we capture a title, a detailed description, who reported it, the date and time it was reported, a severity level and whether it is resolved. Resolution notes can be added later and are optional.

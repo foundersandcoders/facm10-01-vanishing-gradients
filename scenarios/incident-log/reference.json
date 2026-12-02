@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "0.1",
+  "application": {
+    "name": "Incident Log"
+  },
+  "entities": [
+    {
+      "name": "Incident",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "Title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Description",
+          "type": "longText",
+          "required": true
+        },
+        {
+          "name": "ReportedBy",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "ReportedAt",
+          "type": "dateTime",
+          "required": true
+        },
+        {
+          "name": "Severity",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "IsResolved",
+          "type": "yesNo",
+          "required": true
+        },
+        {
+          "name": "ResolutionNotes",
+          "type": "longText",
+          "required": false
+        }
+      ]
+    }
+  ],
+  "associations": []
+}

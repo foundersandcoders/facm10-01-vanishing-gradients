@@ -16,7 +16,7 @@ for i in $(seq 1 "$MAX_RUNS"); do
     --max-budget-usd "$BUDGET" \
     --permission-mode acceptEdits \
     --allowedTools "Bash(dotnet:*),Bash(git:*),Bash(python3:*),Bash(ls:*),Bash(cat:*),Read,Edit,Write,Glob,Grep" \
-    --output-format text 2>&1 | tee "factory/logs/run-$stamp.log"
+    --output-format text < /dev/null 2>&1 | tee "factory/logs/run-$stamp.log"
   last=$(tail -n 5 "factory/logs/run-$stamp.log")
   if grep -q "ALL TASKS DONE" <<<"$last"; then echo "All tasks done."; break; fi
   if grep -q "BLOCKED" <<<"$last"; then echo "Blocked. Read the log, fix the spec or PLAN.md, run again."; break; fi

@@ -1,0 +1,1 @@
+Nous prêtons du matériel aux collaborateurs. Un matériel a un nom, un numéro de série, une catégorie et un indicateur disponible. Les prêts sont enregistrés pour un matériel. Un prêt a le nom de l'emprunteur, la date du prêt, la date de retour prévue, la date de retour effective (facultative) et des notes facultatives sur l'état.

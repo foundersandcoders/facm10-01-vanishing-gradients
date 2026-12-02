@@ -1,0 +1,19 @@
+{
+  "Asset": [
+    "Equipment"
+  ],
+  "Asset.AssetTag": [
+    "Tag",
+    "InventoryTag"
+  ],
+  "Asset.Name": [
+    "AssetName"
+  ],
+  "Asset.IsActive": [
+    "Active"
+  ],
+  "Asset.AssignedTo": [
+    "AssignedToName",
+    "AssigneeName"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "ExpenseLine": [
+    "ExpenseClaimLine",
+    "ClaimLine"
+  ],
+  "ExpenseClaim.EmployeeName": [
+    "Employee"
+  ],
+  "ExpenseLine.HasReceipt": [
+    "ReceiptAttached",
+    "IsReceiptAttached",
+    "Receipt"
+  ],
+  "ExpenseLine.Comment": [
+    "Comments"
+  ],
+  "ExpenseLine.ExpenseDate": [
+    "Date"
+  ]
+}

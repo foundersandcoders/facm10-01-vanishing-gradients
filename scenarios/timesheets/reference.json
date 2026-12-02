@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "0.1",
+  "application": {
+    "name": "Timesheets"
+  },
+  "entities": [
+    {
+      "name": "Timesheet",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "EmployeeName",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "WeekStartDate",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "Status",
+          "type": "text",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "TimesheetEntry",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "TimesheetId",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "WorkDate",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "ProjectCode",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Hours",
+          "type": "decimal",
+          "required": true
+        },
+        {
+          "name": "Comment",
+          "type": "longText",
+          "required": false
+        }
+      ]
+    }
+  ],
+  "associations": [
+    {
+      "parent": "Timesheet",
+      "child": "TimesheetEntry",
+      "cardinality": "oneToMany"
+    }
+  ]
+}

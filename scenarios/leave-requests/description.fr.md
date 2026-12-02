@@ -1,0 +1,1 @@
+Nous avons besoin d'une application pour gérer les demandes de congé. Chaque demande enregistre le nom de l'employé, la date de début, la date de fin, le type de congé et un statut. L'employé peut ajouter un motif en commentaire libre, facultatif.

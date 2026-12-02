@@ -1,0 +1,1 @@
+Reception needs a visitor log. Each visit records the visitor's name, their company (optional), the name of the host, the arrival date and time, the departure date and time (optional, filled when they leave) and a badge number.

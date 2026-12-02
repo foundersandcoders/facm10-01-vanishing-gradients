@@ -1,0 +1,1 @@
+Recruitment tracking. A job opening has a title, a department, an opening date and whether it is still open. Candidates apply to a job opening. A candidate has a full name, an email, an application date and a status. Each candidate can have several interviews. An interview has a date and time, the interviewer's name, a score as a whole number and optional written feedback.

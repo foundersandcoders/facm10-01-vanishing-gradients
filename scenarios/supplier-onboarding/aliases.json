@@ -1,0 +1,26 @@
+{
+  "SupplierContact": [
+    "Contact"
+  ],
+  "Supplier.CompanyName": [
+    "Name",
+    "SupplierName"
+  ],
+  "Supplier.IsApproved": [
+    "Approved"
+  ],
+  "Supplier.Address": [
+    "PostalAddress"
+  ],
+  "SupplierContact.FullName": [
+    "Name",
+    "ContactName"
+  ],
+  "SupplierContact.Phone": [
+    "PhoneNumber"
+  ],
+  "SupplierContact.Role": [
+    "JobTitle",
+    "Function"
+  ]
+}

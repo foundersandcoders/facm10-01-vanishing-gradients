@@ -1,0 +1,1 @@
+L'accueil a besoin d'un registre des visiteurs. Chaque visite enregistre le nom du visiteur, sa société (facultatif), le nom de l'hôte, la date et l'heure d'arrivée, la date et l'heure de départ (facultatif, renseigné à la sortie) et un numéro de badge.

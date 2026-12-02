@@ -1,0 +1,1 @@
+Les employés soumettent des notes de frais. Une note de frais contient le nom de l'employé, la date de soumission, le montant total et un statut. Elle se compose de lignes de dépense. Chaque ligne indique la date de la dépense, une catégorie, un montant, la présence d'un justificatif (oui ou non) et un commentaire facultatif.

@@ -1,0 +1,27 @@
+{
+  "JobOpening": [
+    "Job",
+    "JobOffer",
+    "Vacancy",
+    "JobPosting"
+  ],
+  "JobOpening.Title": [
+    "JobTitle"
+  ],
+  "JobOpening.IsOpen": [
+    "Open"
+  ],
+  "Candidate.FullName": [
+    "Name",
+    "CandidateName"
+  ],
+  "Interview.InterviewDate": [
+    "InterviewDateTime",
+    "DateTime",
+    "ScheduledAt",
+    "InterviewTime"
+  ],
+  "Interview.InterviewerName": [
+    "Interviewer"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "0.1",
+  "application": {
+    "name": "Customer Complaints"
+  },
+  "entities": [
+    {
+      "name": "Complaint",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "CustomerName",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "ReceivedDate",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "Channel",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Details",
+          "type": "longText",
+          "required": true
+        },
+        {
+          "name": "Priority",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "AssignedTo",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "ResponseDueDate",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "IsClosed",
+          "type": "yesNo",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "associations": []
+}

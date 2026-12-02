@@ -1,0 +1,1 @@
+We lend equipment to staff. A piece of equipment has a name, a serial number, a category and an available flag. Loans are recorded against a piece of equipment. A loan has the borrower's name, the loan date, the expected return date, the actual return date (optional) and optional notes about the condition.

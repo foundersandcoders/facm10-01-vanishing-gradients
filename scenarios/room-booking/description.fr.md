@@ -1,0 +1,1 @@
+Une application pour réserver des salles de réunion. Une salle a un nom, une capacité (nombre de places), un étage et l'indication de la présence d'un équipement de visioconférence. Les utilisateurs réservent une salle. Une réservation indique qui a réservé, une date et heure de début, une date et heure de fin et un objet.

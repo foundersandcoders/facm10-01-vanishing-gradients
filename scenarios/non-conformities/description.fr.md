@@ -1,0 +1,1 @@
+L'équipe qualité enregistre les non-conformités. Une non-conformité a une référence, la date de détection, la personne qui l'a détectée, une description, la zone concernée et une gravité. Des actions correctives sont rattachées à une non-conformité. Chaque action a une description de l'action, un responsable, une date d'échéance et un indicateur terminée.

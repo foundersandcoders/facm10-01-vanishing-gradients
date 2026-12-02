@@ -1,0 +1,27 @@
+{
+  "AccessRequest.NeededFrom": [
+    "NeededFromDate",
+    "StartDate",
+    "RequiredFrom",
+    "AccessStartDate"
+  ],
+  "AccessRequest.BusinessReason": [
+    "Reason",
+    "Justification"
+  ],
+  "AccessRequest.IsTemporary": [
+    "Temporary"
+  ],
+  "AccessRequest.SystemName": [
+    "System"
+  ],
+  "AccessRequest.ManagerName": [
+    "Manager"
+  ],
+  "AccessRequest.EmployeeName": [
+    "Employee"
+  ],
+  "AccessRequest.ExpiryDate": [
+    "ExpirationDate"
+  ]
+}

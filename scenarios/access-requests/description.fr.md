@@ -1,0 +1,1 @@
+Les collaborateurs demandent des accès aux systèmes informatiques. Une demande d'accès comporte le nom de l'employé, le nom du système, le niveau d'accès, la date à partir de laquelle l'accès est nécessaire, le motif professionnel en texte libre, le nom du responsable, l'indication accès temporaire ou non, une date d'expiration facultative et un statut.

@@ -1,0 +1,22 @@
+{
+  "CorrectiveAction": [
+    "Action"
+  ],
+  "CorrectiveAction.ActionDescription": [
+    "Description"
+  ],
+  "CorrectiveAction.IsCompleted": [
+    "Completed",
+    "IsDone"
+  ],
+  "CorrectiveAction.Owner": [
+    "OwnerName"
+  ],
+  "NonConformity.DetectedDate": [
+    "DateDetected",
+    "DetectionDate"
+  ],
+  "NonConformity.DetectedBy": [
+    "DetectedByName"
+  ]
+}

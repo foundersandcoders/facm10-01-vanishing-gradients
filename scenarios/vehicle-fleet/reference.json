@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "0.1",
+  "application": {
+    "name": "Vehicle Fleet"
+  },
+  "entities": [
+    {
+      "name": "Vehicle",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "RegistrationPlate",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Make",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Model",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Year",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "Mileage",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "IsAvailable",
+          "type": "yesNo",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "MaintenanceRecord",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "VehicleId",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "ServiceDate",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "Description",
+          "type": "longText",
+          "required": true
+        },
+        {
+          "name": "Cost",
+          "type": "decimal",
+          "required": true
+        },
+        {
+          "name": "Garage",
+          "type": "text",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "associations": [
+    {
+      "parent": "Vehicle",
+      "child": "MaintenanceRecord",
+      "cardinality": "oneToMany"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Quality team records non-conformities. A non-conformity has a reference, the date it was detected, who detected it, a description, the area concerned and a severity. Corrective actions are attached to a non-conformity. Each action has a description of the action, an owner, a due date and a completed flag.

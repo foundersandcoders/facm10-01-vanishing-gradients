@@ -1,0 +1,28 @@
+{
+  "MaintenanceRecord": [
+    "Maintenance",
+    "ServiceRecord"
+  ],
+  "Vehicle.RegistrationPlate": [
+    "Registration",
+    "PlateNumber",
+    "LicensePlate",
+    "Plate"
+  ],
+  "Vehicle.Year": [
+    "YearOfManufacture",
+    "ManufactureYear"
+  ],
+  "Vehicle.Mileage": [
+    "CurrentMileage"
+  ],
+  "Vehicle.IsAvailable": [
+    "Available"
+  ],
+  "MaintenanceRecord.Garage": [
+    "GarageName"
+  ],
+  "MaintenanceRecord.Description": [
+    "WorkDescription"
+  ]
+}

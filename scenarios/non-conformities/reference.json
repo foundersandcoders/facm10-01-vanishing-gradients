@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "0.1",
+  "application": {
+    "name": "Non-Conformities"
+  },
+  "entities": [
+    {
+      "name": "NonConformity",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "Reference",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "DetectedDate",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "DetectedBy",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Description",
+          "type": "longText",
+          "required": true
+        },
+        {
+          "name": "Area",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Severity",
+          "type": "text",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "CorrectiveAction",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "NonConformityId",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "ActionDescription",
+          "type": "longText",
+          "required": true
+        },
+        {
+          "name": "Owner",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "DueDate",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "IsCompleted",
+          "type": "yesNo",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "associations": [
+    {
+      "parent": "NonConformity",
+      "child": "CorrectiveAction",
+      "cardinality": "oneToMany"
+    }
+  ]
+}

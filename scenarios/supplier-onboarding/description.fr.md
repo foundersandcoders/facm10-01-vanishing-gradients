@@ -1,0 +1,1 @@
+Nous référençons de nouveaux fournisseurs. Un fournisseur a une raison sociale, un numéro d'immatriculation, une adresse postale en texte libre, un pays et un indicateur approuvé. Un fournisseur a plusieurs contacts. Chaque contact a un nom complet, un e-mail, un numéro de téléphone (facultatif) et une fonction.

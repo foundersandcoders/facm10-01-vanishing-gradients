@@ -1,0 +1,26 @@
+{
+  "Complaint": [
+    "CustomerComplaint"
+  ],
+  "Complaint.Details": [
+    "Description",
+    "ComplaintDetails"
+  ],
+  "Complaint.ResponseDueDate": [
+    "DueDate",
+    "ResponseDue"
+  ],
+  "Complaint.IsClosed": [
+    "Closed"
+  ],
+  "Complaint.ReceivedDate": [
+    "DateReceived"
+  ],
+  "Complaint.CustomerName": [
+    "Customer"
+  ],
+  "Complaint.AssignedTo": [
+    "AssignedToName",
+    "AssigneeName"
+  ]
+}

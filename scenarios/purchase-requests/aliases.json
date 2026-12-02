@@ -1,0 +1,14 @@
+{
+  "PurchaseRequestLine": [
+    "RequestLine",
+    "PurchaseLine",
+    "Line"
+  ],
+  "PurchaseRequest.RequesterName": [
+    "Requester"
+  ],
+  "PurchaseRequestLine.ItemName": [
+    "Item",
+    "Article"
+  ]
+}

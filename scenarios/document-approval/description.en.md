@@ -1,0 +1,1 @@
+Documents must be approved before publication. An approval record has the document title, a version label, the author, the date submitted, the approver's name, a decision, the decision date (optional until decided) and optional comments.

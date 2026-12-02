@@ -1,0 +1,1 @@
+Nous voulons consigner les incidents informatiques. Pour chaque incident, nous saisissons un titre, une description détaillée, la personne qui l'a signalé, la date et l'heure du signalement, un niveau de gravité et l'indication résolu ou non. Des notes de résolution peuvent être ajoutées plus tard, elles sont facultatives.

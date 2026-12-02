@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "0.1",
+  "application": {
+    "name": "Meeting Room Booking"
+  },
+  "entities": [
+    {
+      "name": "Room",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Capacity",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "Floor",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "HasVideoConference",
+          "type": "yesNo",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "Booking",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "RoomId",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "BookedBy",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "StartTime",
+          "type": "dateTime",
+          "required": true
+        },
+        {
+          "name": "EndTime",
+          "type": "dateTime",
+          "required": true
+        },
+        {
+          "name": "Subject",
+          "type": "text",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "associations": [
+    {
+      "parent": "Room",
+      "child": "Booking",
+      "cardinality": "oneToMany"
+    }
+  ]
+}

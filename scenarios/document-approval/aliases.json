@@ -1,0 +1,26 @@
+{
+  "DocumentApproval": [
+    "Approval",
+    "ApprovalRecord",
+    "DocumentApprovalRecord"
+  ],
+  "DocumentApproval.SubmittedDate": [
+    "SubmissionDate",
+    "DateSubmitted"
+  ],
+  "DocumentApproval.ApproverName": [
+    "Approver"
+  ],
+  "DocumentApproval.Comments": [
+    "Comment"
+  ],
+  "DocumentApproval.Author": [
+    "AuthorName"
+  ],
+  "DocumentApproval.Version": [
+    "VersionLabel"
+  ],
+  "DocumentApproval.DocumentTitle": [
+    "Title"
+  ]
+}

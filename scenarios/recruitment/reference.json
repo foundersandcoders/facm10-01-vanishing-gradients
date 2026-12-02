@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "0.1",
+  "application": {
+    "name": "Recruitment"
+  },
+  "entities": [
+    {
+      "name": "JobOpening",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "Title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Department",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "OpeningDate",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "IsOpen",
+          "type": "yesNo",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "Candidate",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "JobOpeningId",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "FullName",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Email",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "ApplicationDate",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "Status",
+          "type": "text",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "Interview",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "CandidateId",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "InterviewDate",
+          "type": "dateTime",
+          "required": true
+        },
+        {
+          "name": "InterviewerName",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Score",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "Feedback",
+          "type": "longText",
+          "required": false
+        }
+      ]
+    }
+  ],
+  "associations": [
+    {
+      "parent": "JobOpening",
+      "child": "Candidate",
+      "cardinality": "oneToMany"
+    },
+    {
+      "parent": "Candidate",
+      "child": "Interview",
+      "cardinality": "oneToMany"
+    }
+  ]
+}

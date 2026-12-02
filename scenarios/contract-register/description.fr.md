@@ -1,0 +1,1 @@
+Un registre de nos contrats. Un contrat a une référence, un titre, le nom du cocontractant, une date de début, une date de fin, une valeur annuelle en livres, l'indication de renouvellement automatique et des notes facultatives.

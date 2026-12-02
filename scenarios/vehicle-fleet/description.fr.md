@@ -1,0 +1,1 @@
+Gérez notre flotte de véhicules. Un véhicule a une plaque d'immatriculation, une marque, un modèle, une année de fabrication, un kilométrage actuel et un indicateur disponible. Chaque véhicule a des fiches d'entretien. Une fiche indique la date d'intervention, une description des travaux, le coût et le nom du garage.

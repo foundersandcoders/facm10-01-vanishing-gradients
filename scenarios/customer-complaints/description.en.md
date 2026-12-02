@@ -1,0 +1,1 @@
+Track customer complaints. A complaint has the customer's name, the date it was received, the channel it came through, the details as long text, a priority, the person it is assigned to (optional), the date a response is due and whether it is closed.

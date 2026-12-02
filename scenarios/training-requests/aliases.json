@@ -1,0 +1,17 @@
+{
+  "TrainingRequest.DurationDays": [
+    "Duration",
+    "DurationInDays"
+  ],
+  "TrainingRequest.Provider": [
+    "TrainingProvider"
+  ],
+  "TrainingRequest.CourseTitle": [
+    "Course",
+    "Title",
+    "TrainingTitle"
+  ],
+  "TrainingRequest.EmployeeName": [
+    "Employee"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "0.1",
+  "application": {
+    "name": "Change Requests"
+  },
+  "entities": [
+    {
+      "name": "ChangeRequest",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "Title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Description",
+          "type": "longText",
+          "required": true
+        },
+        {
+          "name": "RequestedBy",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "RequestedDate",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "Impact",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "PlannedStart",
+          "type": "dateTime",
+          "required": true
+        },
+        {
+          "name": "PlannedEnd",
+          "type": "dateTime",
+          "required": true
+        },
+        {
+          "name": "IsDowntimeRequired",
+          "type": "yesNo",
+          "required": true
+        },
+        {
+          "name": "Status",
+          "type": "text",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "associations": []
+}

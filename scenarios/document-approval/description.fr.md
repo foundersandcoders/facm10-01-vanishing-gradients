@@ -1,0 +1,1 @@
+Les documents doivent être approuvés avant publication. Une fiche d'approbation comporte le titre du document, un libellé de version, l'auteur, la date de soumission, le nom de l'approbateur, une décision, la date de décision (facultative tant que la décision n'est pas prise) et des commentaires facultatifs.

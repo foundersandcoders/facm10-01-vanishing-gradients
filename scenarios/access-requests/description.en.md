@@ -1,0 +1,1 @@
+Staff request access to IT systems. An access request has the employee's name, the system name, the access level, the date from which access is needed, the business reason as free text, the manager's name, whether the access is temporary, an expiry date that is optional, and a status.

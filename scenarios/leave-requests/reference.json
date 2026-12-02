@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "0.1",
+  "application": {
+    "name": "Leave Requests"
+  },
+  "entities": [
+    {
+      "name": "LeaveRequest",
+      "key": "Id",
+      "fields": [
+        {
+          "name": "Id",
+          "type": "autoKey",
+          "required": true
+        },
+        {
+          "name": "EmployeeName",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "StartDate",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "EndDate",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "LeaveType",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Status",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Reason",
+          "type": "longText",
+          "required": false
+        }
+      ]
+    }
+  ],
+  "associations": []
+}

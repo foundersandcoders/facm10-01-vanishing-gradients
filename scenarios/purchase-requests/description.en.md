@@ -1,0 +1,1 @@
+Staff raise purchase requests. A request has the requester's name, the department, the request date, a written justification and a status. Each request contains several lines, and each line has an item name, a quantity and a unit price.

@@ -1,0 +1,1 @@
+Manage our vehicle fleet. A vehicle has a registration plate, a make, a model, a year of manufacture, a current mileage and an available flag. Each vehicle has maintenance records. A record has the service date, a description of the work, the cost and the garage name.

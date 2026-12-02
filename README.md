@@ -22,7 +22,9 @@ Agents: `claude agents`. Start each agent's name with your own, for example `you
 
 ```
 cd /workspace
-factory/loop.sh 3 2      # 3 builder runs, 2 USD maximum each, reviewer after each run
+FACTORY_AUTHOR=<your-github-username> factory/loop.sh 3 2   # 3 builder runs, 2 USD max each
+# Works in .claude/worktrees/factory-run on branch factory-run, never on main.
+# Each commit is authored by you. At the end the branch is pushed and a pull request opened for your teammate.
 git log --oneline        # what was built
 cat PLAN.md              # what is left
 ```

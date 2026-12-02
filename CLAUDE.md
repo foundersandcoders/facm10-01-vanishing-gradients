@@ -7,6 +7,7 @@
 - No customer data, server address, account name or credential goes into this repository. All scenarios are synthetic. Keep API keys in `.env`, never commit them.
 - One task per run. Small commits. The commit message starts with the task id.
 - C# code targets .NET 10 unless the task says .NET Framework 4.8. If `dotnet` is missing, install the .NET 10 SDK with `curl -fsSL https://dot.net/v1/dotnet-install.sh | bash -s -- --channel 10.0` and add `~/.dotnet` to PATH.
+- The test command is `dotnet test compiler/K2Generator.sln`, run from the repository root. The factory runs it as a gate after every builder run.
 - UK English in comments, documentation and error messages.
 
 ## Layout

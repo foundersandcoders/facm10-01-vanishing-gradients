@@ -4,3 +4,4 @@ factory/logs/
 model/results/*.jsonl
 __pycache__/
 .env
+.claude/worktrees/

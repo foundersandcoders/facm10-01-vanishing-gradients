@@ -36,6 +36,13 @@ cd /workspace
 dotnet test              # uses K2Generator.sln at the repository root
 ```
 
+`dotnet test` ends with "VSTEST_ARTIFACTS_DIRECTORY environment variable was not found, falling back to a user-private temporary directory". This can be ignored. The tests are not affected. What we found (T1c, 02/12/2026, SDK 10.0.404):
+
+- `dotnet test -v:diag` shows the message is printed inside the SDK's `VSTestTask`, by its bundled vstest.console 18.7.1-hotfix. The `dotnet test` CLI starts it with `VSTestArtifactsProcessingMode=collect`, but in SDK 10.0.404 the CLI does not set `VSTEST_ARTIFACTS_DIRECTORY`.
+- The project's packages cannot fix this. Microsoft.NET.Test.Sdk 18.12.0, coverlet.collector 10.1.1 and xunit.runner.visualstudio 4.0.1 were all tried. A `global.json` cannot add the variable either: it only chooses the SDK version or the test runner.
+- The fallback directory is private to the user and only holds test artifacts (attachments, coverage), so it is safe.
+- The message should go away with an SDK release whose CLI sets the variable, or if the tests move to Microsoft.Testing.Platform (that needs xunit v3, a bigger change than this warning is worth).
+
 ## Run the model evaluation
 
 ```

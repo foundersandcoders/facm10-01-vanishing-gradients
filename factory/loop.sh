@@ -12,6 +12,7 @@ MAX_RUNS="${1:-3}"
 BUDGET="${2:-2}"
 BRANCH="factory-run"
 WT="$REPO/.claude/worktrees/$BRANCH"
+SOLUTION="compiler/K2Generator.sln"   # the one test command: dotnet test compiler/K2Generator.sln
 
 # 1. Who is running the loop. A GitHub username is looked up in the team list in ~/.claude/CLAUDE.md.
 if [ -z "${FACTORY_AUTHOR:-}" ]; then
@@ -71,7 +72,16 @@ $RULES" \
   if [ "$(git rev-parse HEAD)" = "$before" ]; then echo "No commit in this run. Read factory/logs/run-$stamp.log."; break; fi
   if [ -n "$(git status --porcelain)" ]; then echo "The run left uncommitted changes. Read the log."; break; fi
 
-  "$REPO/factory/review.sh" "$WT" || { echo "Reviewer rejected $(git log --oneline -1). Read factory/logs/review-*.log, then git revert HEAD if it is right."; break; }
+  # Gate: the factory runs the tests itself, so the result does not depend on an agent's permissions.
+  gate="factory/logs/gate-$stamp.log"
+  if [ -f "$SOLUTION" ]; then
+    if dotnet test "$SOLUTION" > "$gate" 2>&1; then echo "Gate passed: dotnet test $SOLUTION"
+    else echo "Gate failed: dotnet test $SOLUTION. Read $gate."; tail -n 20 "$gate"; break; fi
+  else
+    echo "No $SOLUTION yet, test gate skipped." > "$gate"
+  fi
+
+  "$REPO/factory/review.sh" "$WT" "$gate" || { echo "Reviewer rejected $(git log --oneline -1). Read factory/logs/review-*.log, then git revert HEAD if it is right."; break; }
 done
 
 publish
